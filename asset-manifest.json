@@ -1,7 +1,7 @@
 {
   "files": {
-    "main.css": "/personalsite/static/css/main.61a7f08b.css",
-    "main.js": "/personalsite/static/js/main.7f2bfb1b.js",
+    "main.css": "/personalsite/static/css/main.3637484b.css",
+    "main.js": "/personalsite/static/js/main.ec5483d4.js",
     "static/js/709.632ad907.chunk.js": "/personalsite/static/js/709.632ad907.chunk.js",
     "static/js/787.bbe01249.chunk.js": "/personalsite/static/js/787.bbe01249.chunk.js",
     "static/js/780.f60ddbb7.chunk.js": "/personalsite/static/js/780.f60ddbb7.chunk.js",
@@ -19,6 +19,22 @@
     "static/media/DSCF0087.JPG": "/personalsite/static/media/DSCF0087.724e57b03dd8c987a7eb.JPG",
     "static/media/fipet-demo.mp4": "/personalsite/static/media/fipet-demo.71c4f836ce90a5805c13.mp4",
     "static/media/pcba-demo.mp4": "/personalsite/static/media/pcba-demo.88c240c318df90e35574.mp4",
+    "static/media/DSCF1029.JPG": "/personalsite/static/media/DSCF1029.96545650ca88bf1ca54b.JPG",
+    "static/media/DSCF0981.JPG": "/personalsite/static/media/DSCF0981.1852ed1c3799bb7bc6ae.JPG",
+    "static/media/DSCF0900.JPG": "/personalsite/static/media/DSCF0900.a6c6935efed8ddb852c2.JPG",
+    "static/media/DSCF0912.JPG": "/personalsite/static/media/DSCF0912.cd9450560878dacbbfab.JPG",
+    "static/media/DSCF0942.JPG": "/personalsite/static/media/DSCF0942.5e58dda61ce6dc9aac9f.JPG",
+    "static/media/DSCF0893.JPG": "/personalsite/static/media/DSCF0893.31412a441ef6461f85de.JPG",
+    "static/media/DSCF1070.JPG": "/personalsite/static/media/DSCF1070.673ef42e09611c98a276.JPG",
+    "static/media/DSCF1054.jpg": "/personalsite/static/media/DSCF1054.0c58497b16adda20dbbe.jpg",
+    "static/media/DSCF1169.jpg": "/personalsite/static/media/DSCF1169.32899c571789bbb859d7.jpg",
+    "static/media/DSCF1103 2.jpg": "/personalsite/static/media/DSCF1103 2.1cf52820207d7541f5d9.jpg",
+    "static/media/DSCF1134.jpg": "/personalsite/static/media/DSCF1134.e0341e3af4e4c4188f38.jpg",
+    "static/media/DSCF1088.jpg": "/personalsite/static/media/DSCF1088.2be7da9f0bc49eeaa767.jpg",
+    "static/media/DSCF0970.jpg": "/personalsite/static/media/DSCF0970.95c44b2adc8c72c6ad32.jpg",
+    "static/media/DSCF1002.jpg": "/personalsite/static/media/DSCF1002.9796b6e23c50b96e9108.jpg",
+    "static/media/DSCF1010.jpg": "/personalsite/static/media/DSCF1010.b13da62f03cad80c4905.jpg",
+    "static/media/DSCF1115.jpg": "/personalsite/static/media/DSCF1115.996f07405839fa504ed9.jpg",
     "static/media/vedant.jpg": "/personalsite/static/media/vedant.e0fcf5e5450dfdb745a5.jpg",
     "static/media/vedant-patel-resume.pdf": "/personalsite/static/media/vedant-patel-resume.b63d253d2f4eb2bad91b.pdf",
     "static/media/madison-campus.jpg": "/personalsite/static/media/madison-campus.c0091455b5cb1987d2b7.jpg",
@@ -32,14 +48,14 @@
     "static/media/compsci-kids.jpeg": "/personalsite/static/media/compsci-kids.ef77fb083516deefa5cb.jpeg",
     "index.html": "/personalsite/index.html",
     "static/media/quotvero.svg": "/personalsite/static/media/quotvero.fcebf3b299904f184d7f4b2c9ff0ab62.svg",
-    "main.61a7f08b.css.map": "/personalsite/static/css/main.61a7f08b.css.map",
-    "main.7f2bfb1b.js.map": "/personalsite/static/js/main.7f2bfb1b.js.map",
+    "main.3637484b.css.map": "/personalsite/static/css/main.3637484b.css.map",
+    "main.ec5483d4.js.map": "/personalsite/static/js/main.ec5483d4.js.map",
     "709.632ad907.chunk.js.map": "/personalsite/static/js/709.632ad907.chunk.js.map",
     "787.bbe01249.chunk.js.map": "/personalsite/static/js/787.bbe01249.chunk.js.map",
     "780.f60ddbb7.chunk.js.map": "/personalsite/static/js/780.f60ddbb7.chunk.js.map"
   },
   "entrypoints": [
-    "static/css/main.61a7f08b.css",
-    "static/js/main.7f2bfb1b.js"
+    "static/css/main.3637484b.css",
+    "static/js/main.ec5483d4.js"
   ]
 }
