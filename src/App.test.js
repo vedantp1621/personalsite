@@ -59,6 +59,9 @@ test("preserves projects and current experience facts across home and archive", 
   const normalize = (value) => value.replace(/\s+/g, " ").trim().toLowerCase();
   const original = normalize(baseline.text);
   const homeContent = normalize(document.body.textContent);
+  expect(homeContent).toContain(normalize(
+    "I'm a Junior Computer Science and Data Science undergraduate student aiming to graduate in Winter 2027.",
+  ));
   expect(projectCards).toHaveLength(7);
   expect(workExperiences).toHaveLength(5);
   expect(clubExperiences).toHaveLength(5);
@@ -83,6 +86,9 @@ test("preserves projects and current experience facts across home and archive", 
   baseline.text
     .split("\n\n")
     .filter((text) => text.length > 100 && !text.includes("\n"))
+    // The owner replaced the original sophomore introduction with the text
+    // checked above; retain preservation checks for the other paragraphs.
+    .filter((text) => !text.startsWith("I build software that moves with purpose."))
     .forEach((paragraph) => {
       expect(rendered).toContain(normalize(paragraph));
     });
